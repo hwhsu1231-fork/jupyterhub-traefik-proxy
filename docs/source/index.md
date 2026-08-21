@@ -40,6 +40,8 @@ But in most cases where traefik will actually be used with a key-value store, th
 ### Installation Guide
 
 ```{toctree}
+:caption: Installation Guide
+:hidden:
 :maxdepth: 2
 
 install
@@ -48,6 +50,8 @@ install
 ### Getting Started
 
 ```{toctree}
+:caption: Getting Started
+:hidden:
 :maxdepth: 1
 
 https
@@ -57,9 +61,17 @@ etcd
 consul
 ```
 
+- {doc}`https`
+- {doc}`file`
+- {doc}`redis`
+- {doc}`etcd`
+- {doc}`consul`
+
 ### API Reference
 
 ```{toctree}
+:caption: API Reference
+:hidden:
 :maxdepth: 3
 
 api/index

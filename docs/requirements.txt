@@ -1,4 +1,4 @@
 autodoc-traits
 myst-parser
-pydata-sphinx-theme
+shibuya
 sphinx-copybutton

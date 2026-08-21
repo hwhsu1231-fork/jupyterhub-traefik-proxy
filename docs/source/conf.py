@@ -92,7 +92,7 @@ pygments_style = 'sphinx'
 # The theme to use for HTML and HTML Help pages.  See the documentation for
 # a list of builtin themes.
 #
-html_theme = 'pydata_sphinx_theme'
+html_theme = 'shibuya'
 
 html_favicon = "_static/images/logo/favicon.ico"
 html_logo = "_static/images/logo/logo.png"
@@ -101,6 +101,22 @@ html_logo = "_static/images/logo/logo.png"
 # further.  For a list of options available for each theme, see the
 # documentation.
 #
+html_theme_options = {
+    "accent_color": "orange",
+    "show_ai_links": False,
+    "github_url": "https://github.com/jupyterhub/traefik-proxy",
+}
+
+# Extra context variables passed to the HTML templates.
+#
+html_context = {
+    # Edit this page
+    "source_type": "github",
+    "source_user": "jupyterhub",
+    "source_repo": "traefik-proxy",
+    "source_version": "main",
+    "source_docs_path": "/docs/source/",
+}
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
